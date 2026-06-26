@@ -1,0 +1,9 @@
+name: Omnisys-Join-Messages
+version: 2.1.6
+main: it.omnisys.plugin.OmnisysJoinMessages
+api-version: 1.16
+prefix: CORE
+authors: [ Sgattix ]
+description: Omnicraft Network Join Messages
+website: www.omnicraft.it
+load: STARTUP
